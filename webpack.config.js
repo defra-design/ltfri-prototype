@@ -1,16 +1,12 @@
-const webpack = require('webpack');
-
 const Dotenv = require('dotenv-webpack');
 
 
 module.exports = {
   
   plugins: [
-    new Dotenv(),
-    new webpack.DefinePlugin({
-      'process.env': {
-        OS_API_KEY: JSON.stringify(process.env.OS_API_KEY)
-      }
+    new Dotenv({
+      silent: true,
+      systemvars: true
     }),
   ],
   mode: process.env.NODE_ENV === 'development' ? 'development' : 'production',

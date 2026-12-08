@@ -6,6 +6,9 @@
     "build": "webpack --config webpack.config.js"
   },
   "name": "cyltfr-prototype",
+  "engines": {
+    "node": "24.x"
+  },
   "dependencies": {
     "@govuk-prototype-kit/step-by-step": "2.2.2",
     "dotenv-webpack": "^8.0.1",
